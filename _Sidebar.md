@@ -3,3 +3,4 @@
 - [[Home]]
 - [[Getting-Started]]
 - [[The-Tools]]
+- [[Troubleshooting]]
